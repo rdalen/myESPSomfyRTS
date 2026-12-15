@@ -69,9 +69,6 @@ Here is the corresponding ESPSomfyRTS radio configuration:
 <img width="40%" alt="ESPSomfyRTS radio configuration" src="https://github.com/user-attachments/assets/dd554f1b-836c-40dd-8811-f60dbd8e4370" />
 
 ---
-**Hardware compatibility:** The PCB is designed for the Seeed Studio XIAO ESP32-**S3**. Although the XIAO ESP32-C3 has the same physical form factor, its GPIO assignments differ. In particular, GPIO9 is a boot strapping pin on the ESP32-C3 and should not be used for the CC1101 MOSI connection in this configuration.
-
----
 
 ## Schematic & PCB
 
@@ -95,6 +92,9 @@ Before ordering, I panelized the PCB design so I have several boards available f
 
 <img width="30%" alt="image" src="https://github.com/user-attachments/assets/62ccf98f-2daa-4fc9-895d-60d2b5e694f9" />
 
+---
+
+**Hardware compatibility:** This PCB is designed for the Seeed Studio XIAO ESP32-**S3**. Although the XIAO ESP32-C3 has the same physical form factor, its GPIO assignments differ. In particular, GPIO9 is a boot strapping pin on the ESP32-C3 and should not be used for the CC1101 MOSI connection in this configuration.
 
 ---
 
