@@ -107,7 +107,7 @@ The STL files are available in the **[Enclosure](./Enclosure)** folder of this r
 
 The folder contains the STL files for the box base, lid, adapter plate, and text labels.
 
-In this design I used M3 threaded inserts and 25mm long Counterbore M3 screws
+In this design I used M3 threaded inserts and 25mm long M3 socket head cap screws
 
 <img width="60%" alt="3D printed enclosure" src="https://github.com/user-attachments/assets/83b7fad3-78b1-4a7a-a076-bfe6fb64d51a" />
 
